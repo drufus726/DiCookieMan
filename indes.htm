@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic page setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Dicookieman's website">
+  <title>Dicookieman</title>
+
+  <!-- Styles (kept in this file so it's easy to learn from) -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #fdf6ec;
+      color: #3b2a1a;
+      line-height: 1.6;
+    }
+
+    /* Top navigation bar */
+    header {
+      background-color: #8b5a2b;
+      color: white;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Big welcome section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 24px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #8b5a2b;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background-color: #6e4520;
+    }
+
+    /* Content sections */
+    section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    section h2 {
+      margin-bottom: 12px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #3b2a1a;
+      color: #fdf6ec;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header with site name and links -->
+  <header>
+    <h1>🍪 Dicookieman</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Welcome / hero section -->
+  <div class="hero">
+    <h2>Welcome to my website!</h2>
+    <p>This is my first page, hosted on GitHub Pages.</p>
+    <a class="button" href="#about">Learn more</a>
+  </div>
+
+  <!-- About section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I'm Dicookieman! I'm learning how to build websites with HTML and CSS.
+      This page is my starting point. Edit this text to tell visitors about yourself.
+    </p>
+  </section>
+
+  <!-- Projects section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>A short description of your first project.</p>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>A short description of your second project.</p>
+      </div>
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>A short description of your third project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Find me on <a href="https://github.com/">GitHub</a>.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Dicookieman. Built with HTML and hosted on GitHub Pages.</p>
+  </footer>
+
+  <!-- A tiny bit of JavaScript: say hi in the browser console -->
+  <script>
+    console.log("Welcome to Dicookieman's website!");
+  </script>
+
+</body>
+</html>
